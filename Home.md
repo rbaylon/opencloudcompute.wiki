@@ -6,4 +6,4 @@ Welcome to the opencloudcompute wiki!
 
 # others
 1. vm agent - used to communicate with physical host
-2. storage manager - ???
+2. host storage agent - used for Network storage integration e.g trueNas
