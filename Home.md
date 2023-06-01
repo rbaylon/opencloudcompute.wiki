@@ -1,6 +1,11 @@
 Welcome to the opencloudcompute wiki!
 
-# Initial app architecture.
+### Features
+1. vm management - simplified vm management with auto scaling and load balancing.
+2. vm can scale to another physical host.
+3. built-in application load balancing and layer 4 load balancing.
+
+# Initial app(code) architecture.
 
 ![opencloudcompute drawio (3)](https://github.com/rbaylon/opencloudcompute/assets/2826220/805673cb-cde6-41a6-aa65-4f16b5286833)
 
