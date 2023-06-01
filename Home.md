@@ -3,7 +3,8 @@ Welcome to the opencloudcompute wiki!
 ### Features
 1. vm management - simplified vm management with auto scaling and load balancing.
 2. vm can scale to another physical host.
-3. built-in application load balancing and layer 4 load balancing.
+3. built-in application load balancer and layer 4 load balancer.
+3. image base deployments same as aws ami and friends.
 
 # Initial app(code) architecture.
 
